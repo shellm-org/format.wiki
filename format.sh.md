@@ -1,5 +1,5 @@
-## Name
-**format.sh** - Format your output with style and color.
+## format.sh
+Format your output with style and color.
 
 - [Description](#description)
 - [Standard Output](#standard-output)
