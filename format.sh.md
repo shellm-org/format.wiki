@@ -8,6 +8,7 @@ Format your output with style and color.
 
 ## Description
 Available arguments to the &#39;format&#39; function:
+
     Foreground       │  Foreground (intense)
     _________________│________________________________
                      │
@@ -20,6 +21,7 @@ Available arguments to the &#39;format&#39; function:
     m, magenta       │  im, intenseMagenta
     c, cyan          │  ic, intenseCyan
     w, white         │  iw, intenseWhite
+
     Background       │  Background (intense)
     _________________│________________________________
                      │
@@ -32,6 +34,7 @@ Available arguments to the &#39;format&#39; function:
     om, onMagenta    │  oim, onIntenseMagenta
     oc, onCyan       │  oic, onIntenseCyan
     ow, onWhite      │  oiw, onIntenseWhite
+
     Style            │  Reset style
     _________________│________________________________
                      │
@@ -44,13 +47,14 @@ Available arguments to the &#39;format&#39; function:
     R, reverse       │  rr, RR, resetReverse
     H, hidden        │  rh, RH, resetHidden
     S, strike        │  rs, RS, resetStrike
+
     Extra            │  Explanation
     _________________│________________________________
                      │
     nl, newline      │  Add a newline at the end.
-    dr, dryrun       │  Don&#39;t interpret ansi codes.
+    dr, dryrun       │  Don't interpret ansi codes.
     er, stderr       │  Print on standard error.
-    nr, noreset      │  Don&#39;t reset previous sequences.
+    nr, noreset      │  Don't reset previous sequences.
     --               │  Stop interpretation of arguments as options.
 
 ## Functions
