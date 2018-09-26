@@ -68,10 +68,18 @@ Format the output with style and color
 
 
 ## Examples
-- **format onBlack intenseGreen faint bold; echo &#39;SUCCESS!&#39;; format reset
-Black background, intense-green foreground, fainted and bold.**
-- **format B k U oib nl INFO
-Bold, black foreground, underline, intense-blue background and new line.**
+- **Black background, intense-green foreground, fainted and bold:**
+
+  ```bash
+  format onBlack intenseGreen faint bold; echo 'SUCCESS!'; format reset
+  ```
+
+- **Bold, black foreground, underline, intense-blue background and new line:**
+
+  ```bash
+  format B k U oib nl INFO
+  ```
+
 
 ## Notes
 On linux terminals (tty), high intensity colors will
